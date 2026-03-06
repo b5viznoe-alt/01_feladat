@@ -1,0 +1,29 @@
+body{
+    background-color: papayawhip;
+    color: #8B4513;
+    width: 1000px;
+}
+p{
+    text-align: justify;
+}
+h1{
+    color: #383838;
+}
+.fokeret{
+
+}
+.fejlec{
+    width: 1000px;
+    margin: 10px;
+    background-image: url(szines.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.menu{
+    width: 250px;
+    float: left;
+    padding: 10px;
+}
+.tartalom{
+
+}
